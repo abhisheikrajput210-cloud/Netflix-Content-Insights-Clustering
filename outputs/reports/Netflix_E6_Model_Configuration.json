@@ -1,0 +1,16 @@
+{
+    "experiment": "E6",
+    "algorithm": "K-Means",
+    "number_of_clusters": 4,
+    "features_used": [
+        "genre",
+        "country",
+        "rating",
+        "description"
+    ],
+    "feature_matrix_shape": [
+        7787,
+        275
+    ],
+    "random_state": 42
+}

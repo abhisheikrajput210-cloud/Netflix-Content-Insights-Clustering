@@ -1,0 +1,2 @@
+Algorithm,Feature Configuration,Number of Clusters,Inertia,Silhouette Score,Davies-Bouldin Score,Calinski-Harabasz Score
+K-Means,E2_Hybrid_Model,2,28756.6868120663,0.22944172552809514,1.6917734793621846,2274.093813835076

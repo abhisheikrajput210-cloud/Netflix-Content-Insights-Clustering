@@ -1,0 +1,2 @@
+Model,Experiment,Number of Clusters,Inertia,Silhouette Score,Davies-Bouldin Index,Calinski-Harabasz Index
+K-Means,E6,4,21833.259054973383,0.21182439374291803,2.843943616505303,569.6194513206324

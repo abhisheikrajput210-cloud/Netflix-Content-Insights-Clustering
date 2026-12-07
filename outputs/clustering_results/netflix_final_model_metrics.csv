@@ -1,0 +1,2 @@
+Experiment,Algorithm,Silhouette Score,Davies-Bouldin Score,Calinski-Harabasz Score,Inertia
+E1_Metadata_Baseline,K-Means,0.47233031787571966,1.4478770448568021,1181.5282704514796,8207.840003974929
